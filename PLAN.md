@@ -509,3 +509,16 @@ tocar *Curso Referente Digital*; lo de datos sensibles sigue pendiente.
       el resto cerrado en Done, reuniones a Q&A RD, vista quitada de la
       raíz. Quedan 3 tarjetas para conversar (Destilar el método,
       Entregables, Prep primeros videos)
+
+### Nombre nuevo: Extiende tu Vitalidad (2026-12-02)
+
+El equipo cambió el nombre a *Extiende tu Vitalidad* y compró
+`extiendetuvitalidad.com` en Cloudflare.
+
+- [x] Sitio, PDF de las guías (breves y completas) y nombre del remitente
+      de Brevo con el nombre nuevo; versión del texto de consentimiento
+      subida porque nombra el programa
+- [x] `extiendetuvitalidad.com` y `www` agregados al proyecto de Pages;
+      `functions/_middleware.js` redirige el dominio viejo y `www` al nuevo
+- [x] Probado en la vista previa de la rama
+

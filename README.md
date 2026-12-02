@@ -1,6 +1,6 @@
 # Diseña tu Jubilación — sitio web
 
-Dominio: `disenatujubilacion.com` · Desplegado en Cloudflare Pages (plan gratuito).
+Dominio: `extiendetuvitalidad.com` (antes `disenatujubilacion.com`, que redirige al nuevo) · Desplegado en Cloudflare Pages (plan gratuito).
 
 Ver [`PLAN.md`](./PLAN.md) para las etapas de trabajo y su estado.
 

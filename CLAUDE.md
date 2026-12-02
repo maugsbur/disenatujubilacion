@@ -1,4 +1,11 @@
-# Diseña tu Jubilación — contexto del proyecto
+# Extiende tu Vitalidad — contexto del proyecto
+
+**Nombre nuevo desde el 02/12/2026: Extiende tu Vitalidad**, en
+`extiendetuvitalidad.com`. Antes se llamó Diseña tu Jubilación y vivió en
+`disenatujubilacion.com`, que sigue conectado y redirige al nuevo con un 301
+(`functions/_middleware.js`, salvo `/api/` y `/assets/pdfs/`). El proyecto
+de Cloudflare Pages, el repo, el correo de contacto, Instagram, Calendly y el
+remitente de Brevo conservan el nombre viejo hasta que el equipo los cambie.
 
 Sitio de captación para un programa de acompañamiento de 3 meses en la
 transición al retiro. Público: líderes y profesionales exitosos, con la plata
@@ -174,6 +181,12 @@ durante 2026. Las tres cuentas del equipo dependen de él hoy para escribir
 desde `contacto@disenatujubilacion.com`. Por eso el correo transaccional va
 por Brevo y no por Gmail. Hay que resolverlo antes de esa fecha.
 
+**Un dominio de Cloudflare Pages agregado por API queda en "CNAME record not
+set"** aunque la zona esté en la misma cuenta: la API no crea el registro DNS,
+y el token de `wrangler login` solo lee zonas. Lo crea una persona del equipo
+en el dashboard (DNS → CNAME `@` y `www` → `disenatujubilacion.pages.dev`,
+con proxy). Pasó con `extiendetuvitalidad.com` el 02/12/2026.
+
 **Un despliegue de Apps Script no se actualiza solo al hacer `clasp push`.**
 Hay que ir a Implementar → Gestionar implementaciones → Nueva versión. Y
 transferir la propiedad del archivo **no** cambia el "Ejecutar como" de un
@@ -185,7 +198,7 @@ No hay arnés de tests. Lo que caza bugs de verdad acá es `curl` contra
 producción, porque el riesgo vive en integraciones de terceros:
 
 ```bash
-curl -s -X POST https://disenatujubilacion.com/api/submit \
+curl -s -X POST https://extiendetuvitalidad.com/api/submit \
   -H 'Content-Type: application/json' \
   -d '{"email":"prueba@ejemplo.com","guia":"DOMINO","totales":{...}}'
 ```
