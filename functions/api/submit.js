@@ -138,7 +138,7 @@ async function enviarCorreo_(env, datos) {
   }
 
   const cuerpo = {
-    sender: { email: env.BREVO_SENDER_EMAIL || 'hola@disenatujubilacion.com', name: env.BREVO_SENDER_NAME || 'Diseña tu Jubilación' },
+    sender: { email: env.BREVO_SENDER_EMAIL || 'hola@disenatujubilacion.com', name: env.BREVO_SENDER_NAME || 'Extiende tu Vitalidad' },
     to: [{ email: datos.email }],
     templateId: Number(templateId)
   };
@@ -188,10 +188,10 @@ function pdfParaGuia_(env, guia) {
 function nombreArchivoParaGuia_(guia) {
   return (
     {
-      PLAN: 'Diseña tu Jubilación - Guía PLAN.pdf',
-      HABLAR: 'Diseña tu Jubilación - Guía HABLAR.pdf',
-      ENTUSIASMO: 'Diseña tu Jubilación - Guía ENTUSIASMO.pdf',
-      PILARES: 'Diseña tu Jubilación - Guía PILARES.pdf'
+      PLAN: 'Extiende tu Vitalidad - Guía PLAN.pdf',
+      HABLAR: 'Extiende tu Vitalidad - Guía HABLAR.pdf',
+      ENTUSIASMO: 'Extiende tu Vitalidad - Guía ENTUSIASMO.pdf',
+      PILARES: 'Extiende tu Vitalidad - Guía PILARES.pdf'
     }[guia] || 'guia.pdf'
   );
 }

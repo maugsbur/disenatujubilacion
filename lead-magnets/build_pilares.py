@@ -79,12 +79,12 @@ def pick(nombre, frase):
             f'<td class="tx"><span class="pl">{nombre}</span>{frase}</td></tr></table></div>')
 
 
-AUTODIAG = "https://disenatujubilacion.com/autodiagnostico?utm_source=pdf-pilares"
+AUTODIAG = "https://extiendetuvitalidad.com/autodiagnostico?utm_source=pdf-pilares"
 
 body = """
 <div class="page cover">
   <div class="cover-inner">
-    <div class="eyebrow">Diseña tu Jubilación</div>
+    <div class="eyebrow">Extiende tu Vitalidad</div>
     <h1>Tu jubilación<br>se juega en cinco<br>pilares. Y ninguno<br>cae solo.</h1>
     <div class="sub">Una guía corta para entender qué sostiene esta etapa, cómo se arrastran los pilares entre sí y por dónde te conviene empezar. Se lee en diez minutos.</div>
     <div class="footer">Guía · 5 pilares · Efecto dominó</div>
@@ -202,7 +202,7 @@ body = """
     + pick("Finanzas", "Sé con número cuánto cuesta un mes de mi vida y cuánto voy a recibir al mes cuando deje de trabajar.") + f"""
   <p style="margin-top:7mm;">La que marcaste es probablemente tu punto de partida. Vuelve a la página anterior y mira qué está arrastrando.</p>
   <div class="note">
-    <p><strong>Si quieres el dato completo.</strong> Esto es una aproximación rápida. El autodiagnóstico online tiene 25 preguntas, toma doce minutos y te muestra cómo estás en cada uno de los cinco pilares: <a href="{AUTODIAG}"><strong>disenatujubilacion.com/autodiagnostico</strong></a></p>
+    <p><strong>Si quieres el dato completo.</strong> Esto es una aproximación rápida. El autodiagnóstico online tiene 25 preguntas, toma doce minutos y te muestra cómo estás en cada uno de los cinco pilares: <a href="{AUTODIAG}"><strong>extiendetuvitalidad.com/autodiagnostico</strong></a></p>
   </div>
   <div class="pgnum">7</div>
 </div>

@@ -1,4 +1,4 @@
-/* Autodiagnóstico de los 5 pilares — Diseña tu Jubilación
+/* Autodiagnóstico de los 5 pilares — Extiende tu Vitalidad
  * Una sola página, dos vistas. El cálculo ocurre acá, en el navegador:
  * el resultado se muestra aunque el envío a /api/submit falle.
  */
@@ -17,7 +17,7 @@
   // specs/consentimiento.md — no borrar la rama de LEY_21719.
   var REGIMEN = 'PRE_LEY';
   var TEXT_VERSION = REGIMEN === 'PRE_LEY'
-    ? 'autodiagnostico-preley-2026-09'
+    ? 'autodiagnostico-preley-2026-12'
     : 'autodiagnostico-ley21719-2026-12';
 
   var PILLARS = [

@@ -253,7 +253,7 @@ def build():
     ws.merge_cells(f"B{r}:E{r}")
     celda(f"B{r}", "Cálculo simple: usa la rentabilidad sobre la inflación que anotes y no considera "
                    "impuestos. Es orientación personal, no asesoría financiera ni previsional · "
-                   "Diseña tu Jubilación",
+                   "Extiende tu Vitalidad",
           F_NOTA)
     ws.row_dimensions[r].height = 36
 

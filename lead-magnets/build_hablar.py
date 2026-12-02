@@ -4,7 +4,7 @@ from build_common import wrap, to_px, cta
 body = """
 <div class="page cover">
   <div class="cover-inner">
-    <div class="eyebrow">Diseña tu Jubilación</div>
+    <div class="eyebrow">Extiende tu Vitalidad</div>
     <h1>Las cuatro<br>conversaciones que<br>hay que tener antes<br>de jubilar</h1>
     <div class="sub">Una forma simple de empezar las cuatro conversaciones que casi nadie tiene a tiempo, y que casi todos terminan teniendo en el peor momento.</div>
     <div class="footer">Guía práctica · Cuatro conversaciones · Antes de jubilar</div>

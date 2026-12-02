@@ -18,7 +18,7 @@ def decision(n, num, kicker, title, que, porque, accion, hecho, extra=""):
 body = """
 <div class="page cover">
   <div class="cover-inner">
-    <div class="eyebrow">Diseña tu Jubilación</div>
+    <div class="eyebrow">Extiende tu Vitalidad</div>
     <h1>Tu jubilación no<br>se resuelve esta<br>semana. Estas cuatro<br>acciones sí.</h1>
     <div class="sub">Sin planes largos, sin hábitos nuevos y sin agobio. Cuatro acciones que se hacen una vez y quedan hechas.</div>
     <div class="footer">Guía práctica · Cuatro acciones · Sin agobio</div>

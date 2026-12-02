@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var TEXT_VERSION = 'captura-v1-2026-09';
+  var TEXT_VERSION = 'captura-v2-2026-12';
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   var form = document.getElementById('capForm');

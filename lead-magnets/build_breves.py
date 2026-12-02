@@ -79,7 +79,7 @@ def pagina1(titulo, sub, cuerpo):
     return f"""
 <div class="page brief">
   <div class="brief-top">
-    <div class="eyebrow">Diseña tu Jubilación</div>
+    <div class="eyebrow">Extiende tu Vitalidad</div>
     <h1>{titulo}</h1>
     <div class="sub">{sub}</div>
   </div>

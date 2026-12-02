@@ -105,7 +105,7 @@ def drag(title, bullets):
 body = """
 <div class="page cover">
   <div class="cover-inner">
-    <div class="eyebrow">Diseña tu Jubilación</div>
+    <div class="eyebrow">Extiende tu Vitalidad</div>
     <h1>Tu bienestar en la<br>jubilación depende de<br>cinco pilares. ¿Cuál<br>está más débil hoy?</h1>
     <div class="sub">Un autodiagnóstico de 25 preguntas para descubrir dónde está tu cuello de botella antes de que llegue el momento. Toma doce minutos y se responde con lápiz.</div>
     <div class="footer">Autodiagnóstico · 5 pilares · Efecto dominó</div>
