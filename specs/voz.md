@@ -8,7 +8,7 @@ CLAUDE.md § Cómo se escribe el copy). Existe por dos razones: que Claude Code
 pueda escribir aunque el conector de Notion falle, y que git guarde el
 historial de cómo cambiaron las reglas.
 
-Última sincronización: 2026-10-30 (Notion editada por última vez el 21/10/2026).
+Última sincronización: 2026-12-05 (Notion editada por última vez el 05/12/2026).
 -->
 
 # Cómo escribimos (copia de Notion)
@@ -32,6 +32,21 @@ proceso para crear contenido en *🎬 Cómo creamos contenido* y el diseño del
 programa en *Programa vigente*, todos en Notion.
 
 ## Para quién escribimos
+
+**Desde el 05/12/2026 no hablamos de jubilación ni de retiro** *(Nicole,
+05/12/2026, junto con el nombre nuevo, Extiende tu Vitalidad)*. El público no
+piensa en la jubilación: la evita, y una pieza que la nombra le habla de algo
+en lo que todavía no se reconoce. Le hablamos a **profesionales senior** sobre
+lo que sí quieren: **un futuro con energía, autonomía y propósito**.
+"Jubilación", "jubilar", "retiro" y "retirarse" no van en el copy visible
+(sitio, guías, correos, bio, piezas); lo que antes se decía con ellas se dice
+desde lo que la persona vive y quiere: los años que vienen, seguir con
+energía, decidir por ti, tener algo que te entusiasme. "Próximo a jubilar",
+más abajo, describe su edad y su momento de carrera, no el tema de la pieza.
+"Propósito" va en la frase de la promesa, que es del equipo; en el desarrollo
+se dice concreto (ver Palabras). Las citas textuales de participantes no se
+cambian aunque nombren la jubilación. Pendiente del equipo: cómo queda el
+punto del gancho que "ubica la etapa de dejar de trabajar".
 
 Profesional o líder de **55 a 65 años**, con la identidad muy pegada a su
 trabajo, **próximo a jubilar** (no jubilado). Planificó su carrera con rigor
@@ -167,9 +182,20 @@ plata, atrae también a quien no va a estar dispuesto a pagar.
 | **acción** | "decisión", salvo en la Ficha de Decisiones | Ver "Siempre acción" |
 | **participante del programa piloto** | "ex alumno/a de Jubilar.me" | El público nuevo no conoce esa marca |
 | **peak** | **pico** | En Chile es vulgar *(Marcel, 09/09)* |
-| **@disenatujubilacion** | @diseñatujubilación | El handle real no tiene eñe ni tilde |
+| **@extiendetuvitalidad** | @disenatujubilacion | El handle cambió el 05/12/2026 con el nombre nuevo |
 | **acompañar** | "ayudar" | "Ayudar" pone a la persona como necesitada *(del piloto, vigente 23/09)*. Con el Achiever, en la promesa (bio, sitio, CTA, llamada) se dice "diseñar contigo" o "trabajar contigo"; "acompañar" queda para el día a día del programa *(Marcel, 14/10)* |
 | **hacerse cargo** (de su salud, su tiempo) | "cuidar", "que la cuiden" | El mensaje es la responsabilidad propia *(ídem)* |
+| **relaciones humanas** | "salud social", "pilar social" | "Social" se leyó como "club de puro viejito" o redes sociales *(Marcel y Nicole, 10/11/2026, entrevistas)* |
+| **visión de una buena vejez** | "propósito" | "Propósito" pesa y suena abstracto; la visión de cómo quiere estar a los 80 es concreta *(ídem)*. Acotada el 05/12: "propósito" sí va en la frase de la promesa |
+| **tu mejor versión** | "seguir siendo tú" | Quien hoy no está bien no quiere seguir igual *(ídem)* |
+| **mejorar** el estado físico | "mantener" | Puede que hoy esté mal *(Marcel, 10/11/2026)* |
+| **preparación para escenarios complejos** | "escenarios complejos" a secas | Nombra la salida, no solo la amenaza *(ídem)* |
+
+**Se vende el acompañamiento; el método es el cómo** *(Marcel y Nicole,
+10/11/2026)*. En las entrevistas, medir, priorizar y las herramientas se
+leyeron como "muy ingenieril"; lo valorado fue la guía y la contención. La
+promesa dice primero con quién y hacia dónde, y después el método. No choca
+con la regla del Achiever: el proyecto se hace acompañado.
 
 La cantidad de sesiones no se publica: se conversa en la llamada.
 
