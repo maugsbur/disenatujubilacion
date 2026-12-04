@@ -38,7 +38,8 @@ programa en *Programa vigente*, todos en Notion.
 piensa en la jubilación: la evita, y una pieza que la nombra le habla de algo
 en lo que todavía no se reconoce. Le hablamos a **profesionales senior** sobre
 lo que sí quieren: **un futuro con energía, autonomía y propósito**.
-"Jubilación", "jubilar", "retiro" y "retirarse" no van en el copy visible
+"Jubilación", "jubilar", "retiro" y "retirarse" (en el sentido de dejar de
+trabajar; "retirar el consentimiento" no cuenta) no van en el copy visible
 (sitio, guías, correos, bio, piezas); lo que antes se decía con ellas se dice
 desde lo que la persona vive y quiere: los años que vienen, seguir con
 energía, decidir por ti, tener algo que te entusiasme. "Próximo a jubilar",
