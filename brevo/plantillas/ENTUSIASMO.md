@@ -31,7 +31,7 @@ Igual al de Brevo al 30/10/2026 (lo cambió el equipo directo en Brevo; Brevo ma
 > Lo replicable no es su objetivo, que es suyo. Es el orden: primero una dirección propia, después una auditoría honesta de la agenda, los apoyos que faltan, los hábitos, el dinero, y al final las conversaciones que hacen que todo eso sea sostenible con tu gente.
 >
 > Si quieres que revisemos tu caso juntos, agenda una llamada de evaluación de cortesía de 45 minutos con Margarita, quien coordina el programa:
-> https://calendly.com/margarita-disenatujubilacion/45min
+> https://calendly.com/extiende-tu-vitalidad/45min
 >
 > --
 > Diseña tu Jubilación

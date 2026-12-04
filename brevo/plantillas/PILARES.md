@@ -39,7 +39,7 @@ Tu guía: los cinco pilares de tu jubilación
 >
 > Y si prefieres revisarlo en conversación, agenda una llamada de
 > evaluación de cortesía de 45 minutos con Margarita, que coordina el programa:
-> **[calendly.com/margarita-disenatujubilacion/45min](https://calendly.com/margarita-disenatujubilacion/45min?utm_source=correo-pilares)**
+> **[calendly.com/extiende-tu-vitalidad/45min](https://calendly.com/extiende-tu-vitalidad/45min?utm_source=correo-pilares)**
 >
 > Diseña tu Jubilación
 

@@ -113,8 +113,8 @@ CSS = """
 # El enlace de agendamiento. La llamada pasó de 40 a 45 minutos y la URL vieja
 # quedó muerta — los PDF que circulaban antes de 2026-09-10 apuntaban a ella.
 # Si vuelve a cambiar, se cambia ACÁ y se regeneran las cuatro guías.
-CAL = "https://calendly.com/margarita-disenatujubilacion/45min"
-CAL_TEXTO = "calendly.com/margarita-disenatujubilacion/45min"
+CAL = "https://calendly.com/extiende-tu-vitalidad/45min"
+CAL_TEXTO = "calendly.com/extiende-tu-vitalidad/45min"
 
 
 def cal_url(utm=None):

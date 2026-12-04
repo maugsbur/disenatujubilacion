@@ -4,13 +4,17 @@
 `extiendetuvitalidad.com`. Antes se llamó Diseña tu Jubilación y vivió en
 `disenatujubilacion.com`, que sigue conectado y redirige al nuevo con un 301
 (`functions/_middleware.js`, salvo `/api/` y `/assets/pdfs/`). El proyecto
-de Cloudflare Pages, el repo, el correo de contacto, Instagram, Calendly y el
-remitente de Brevo conservan el nombre viejo hasta que el equipo los cambie.
+de Cloudflare Pages, el repo y el remitente de Brevo conservan el nombre
+viejo hasta que el equipo los cambie. Desde el 05/12/2026 ya son nuevos:
+Instagram `@extiendetuvitalidad`, el correo `contacto@extiendetuvitalidad.com`
+(reenvío de Cloudflare) y el Calendly `calendly.com/extiende-tu-vitalidad/45min`.
 
-Sitio de captación para un programa de acompañamiento de 3 meses en la
-transición al retiro. Público: líderes y profesionales exitosos, con la plata
-resuelta y trabajólicos, próximos a jubilar y evitando pensar en eso, cuya
-identidad está anclada al trabajo. Chile y Latinoamérica, ticket
+Sitio de captación para un programa de acompañamiento de 3 meses de
+coaching de longevidad: **un futuro con energía, autonomía y propósito**.
+Público: profesionales senior y líderes exitosos (55 a 65), con la plata
+resuelta y trabajólicos, cuya identidad está anclada al trabajo. **Desde el
+05/12/2026 no se habla de jubilación ni de retiro** en el copy visible: el
+público no piensa en eso y lo evita (regla en *✍️ Cómo escribimos*). Chile y Latinoamérica, ticket
 USD 1.000, ingreso continuo sin cohortes.
 
 **El sitio no es el funnel — Instagram lo es.** El sitio cumple tres
@@ -77,7 +81,10 @@ mano**: las reglas se escriben en Notion.
 
 Lo esencial, para no equivocarse sin abrirla:
 
-- Se le habla a quien **todavía no jubila**: presente y futuro, nunca pasado.
+- **Sin "jubilación", "jubilar" ni "retiro"** en el copy visible (desde el
+  05/12/2026). Se habla de los años que vienen, con energía, autonomía y
+  propósito. Las citas textuales de participantes no se tocan.
+- Presente y futuro, nunca pasado.
 - **Ninguna metáfora sin explicar**, **sin absolutos** y **sin rayas (—)**.
 - **Ni tono motivacional ni urgencia fabricada.** La urgencia y el miedo se
   usan solo si son reales, con su dato. Toda pérdida se nombra junto con su

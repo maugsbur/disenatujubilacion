@@ -57,7 +57,7 @@ Igual al de Brevo al 30/10/2026 (lo cambió el equipo directo en Brevo; Brevo ma
 > Tu pilar más bajo es {{params.pilarMasBajo}}. No es un diagnóstico ni un juicio: es el pilar donde, según lo que respondiste, una acción concreta va a rendir más que en cualquier otro lado.
 >
 > Si quieres que revisemos tu caso juntos, agenda una llamada de evaluación de cortesía de 45 minutos con Margarita, quien coordina el programa:
-> https://calendly.com/margarita-disenatujubilacion/45min
+> https://calendly.com/extiende-tu-vitalidad/45min
 >
 > --
 > Diseña tu Jubilación

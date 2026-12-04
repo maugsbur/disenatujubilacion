@@ -55,8 +55,8 @@
       title: 'Si tu más bajo es Mental y Cognitivo',
       items: [
         'Arrastra <strong>Físico</strong>: sin descanso no hay recuperación, y tampoco energía para entrenar.',
-        'Arrastra <strong>Social</strong>: cuando aparece deterioro cognitivo, seguir una conversación cuesta más, y la reacción natural es retirarse.',
-        'Arrastra <strong>Propósito</strong>: perder capacidades cognitivas es lo que más preocupa a la gente en esta etapa, y sin cabeza no hay plan que se sostenga.'
+        'Arrastra <strong>Social</strong>: cuando aparece deterioro cognitivo, seguir una conversación cuesta más, y la reacción natural es aislarse.',
+        'Arrastra <strong>Propósito</strong>: perder capacidades cognitivas es lo que más preocupa a la gente con los años, y sin cabeza no hay plan que se sostenga.'
       ]
     },
     social: {
@@ -334,7 +334,7 @@
       if (!res.ok) throw new Error('status ' + res.status);
       setSendStatus('Te enviamos este resultado también a tu correo.');
     }).catch(function () {
-      setSendStatus('Tu resultado es válido igual: aún no pudimos confirmar el envío a tu correo. Si no llega en unos minutos, escríbenos a disenatujubilacion@gmail.com.');
+      setSendStatus('Tu resultado es válido igual: aún no pudimos confirmar el envío a tu correo. Si no llega en unos minutos, escríbenos a contacto@extiendetuvitalidad.com.');
     });
   }
 

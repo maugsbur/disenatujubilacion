@@ -33,7 +33,7 @@ Versión del 30/10/2026: la del equipo en Brevo, ajustada por Claude para que ca
 > Elige la que te dio más incomodidad al leerla. Casi siempre es la que más falta hace.
 >
 > Si quieres que revisemos tu caso juntos, agenda una llamada de evaluación de cortesía de 45 minutos con Margarita, quien coordina el programa:
-> https://calendly.com/margarita-disenatujubilacion/45min
+> https://calendly.com/extiende-tu-vitalidad/45min
 >
 > --
 > Diseña tu Jubilación

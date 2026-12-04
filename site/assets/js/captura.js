@@ -83,11 +83,11 @@
         if (r.data.correoEnviado) {
           showOk('<strong>Listo.</strong> Te enviamos la guía a tu correo. Revisa también la carpeta de spam, por si acaso.');
         } else {
-          showOk('<strong>Recibimos tu solicitud.</strong> Tu guía va en camino; si no te llega en unos minutos, escríbenos a disenatujubilacion@gmail.com.');
+          showOk('<strong>Recibimos tu solicitud.</strong> Tu guía va en camino; si no te llega en unos minutos, escríbenos a contacto@extiendetuvitalidad.com.');
         }
       })
       .catch(function () {
-        showError('No pudimos procesar tu solicitud. Inténtalo de nuevo en un momento, o escríbenos a disenatujubilacion@gmail.com.');
+        showError('No pudimos procesar tu solicitud. Inténtalo de nuevo en un momento, o escríbenos a contacto@extiendetuvitalidad.com.');
         if (submitBtn) {
           submitBtn.disabled = false;
           submitBtn.textContent = 'Enviarme la guía';
