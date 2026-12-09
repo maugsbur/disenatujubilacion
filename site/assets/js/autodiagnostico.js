@@ -17,7 +17,7 @@
   // specs/consentimiento.md — no borrar la rama de LEY_21719.
   var REGIMEN = 'PRE_LEY';
   var TEXT_VERSION = REGIMEN === 'PRE_LEY'
-    ? 'autodiagnostico-preley-2026-12'
+    ? 'autodiagnostico-preley-2026-12b'
     : 'autodiagnostico-ley21719-2026-12';
 
   var PILLARS = [
