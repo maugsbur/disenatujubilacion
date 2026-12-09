@@ -8,7 +8,7 @@ CLAUDE.md § Cómo se escribe el copy). Existe por dos razones: que Claude Code
 pueda escribir aunque el conector de Notion falle, y que git guarde el
 historial de cómo cambiaron las reglas.
 
-Última sincronización: 2026-12-05 (Notion editada por última vez el 05/12/2026).
+Última sincronización: 2026-12-09 (Notion editada por última vez el 09/12/2026).
 -->
 
 # Cómo escribimos (copia de Notion)
@@ -123,6 +123,11 @@ plata, atrae también a quien no va a estar dispuesto a pagar.
   sigue vigente para mostrar que lo que se elige hoy tiene consecuencias. En salud y previsión, lo que se dice es qué conversar con el
   médico o el asesor. *(Marcel, 24/09/2026; reemplaza "No decimos qué
   hacer".)*
+- **Que la persona elige no es nuestra carta de presentación** *(Nicole,
+  09/12/2026)*. Nos mostramos como expertos que dicen qué hacer. La decisión
+  es de la persona, pero frases como "no venimos a decirte qué hacer" o
+  "quien decide eres tú" vienen del enfoque anterior al 24/09 y se sacan
+  donde aparezcan.
 - **El dato antes que el adjetivo.** Frases cortas, una idea por bloque.
 - **Se muestra lo que está en juego, con la realidad.** El miedo y la
   urgencia se usan cuando son reales: un costo documentado, un plazo que
@@ -153,6 +158,11 @@ plata, atrae también a quien no va a estar dispuesto a pagar.
 - **Es una voz, no un tema.**
 
 ## Reglas de escritura
+
+**La invitación a medirse pregunta cómo está la persona, no qué le falla**
+*(Nicole, 09/12/2026, título del autodiagnóstico: "¿Cómo estás en cada
+uno?" en vez de "¿Cuál está más débil hoy?")*. Dentro del resultado sí se
+nombra el pilar más bajo, porque es por donde conviene empezar.
 
 | Regla | Por qué | Origen |
 |---|---|---|
