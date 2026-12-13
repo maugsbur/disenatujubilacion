@@ -194,6 +194,15 @@ y el token de `wrangler login` solo lee zonas. Lo crea una persona del equipo
 en el dashboard (DNS → CNAME `@` y `www` → `disenatujubilacion.pages.dev`,
 con proxy). Pasó con `extiendetuvitalidad.com` el 02/12/2026.
 
+**"El sitio está caído" puede ser la red de quien mira, no el sitio.** El
+13/12/2026 `extiendetuvitalidad.com` no cargaba desde una conexión en España,
+pero respondía 200 pidiéndolo a otra IP de Cloudflare (`curl --resolve
+extiendetuvitalidad.com:443:188.114.98.0 https://extiendetuvitalidad.com/`).
+Lo que fallaba era el rango `188.114.96.0/23`, que Cloudflare le asigna al
+dominio: algunas operadoras españolas bloquean IPs de Cloudflare durante los
+partidos de fútbol por orden judicial. Antes de tocar nada, prueba así y desde
+otra red (datos del celular).
+
 **Un despliegue de Apps Script no se actualiza solo al hacer `clasp push`.**
 Hay que ir a Implementar → Gestionar implementaciones → Nueva versión. Y
 transferir la propiedad del archivo **no** cambia el "Ejecutar como" de un
