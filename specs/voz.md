@@ -8,7 +8,7 @@ CLAUDE.md § Cómo se escribe el copy). Existe por dos razones: que Claude Code
 pueda escribir aunque el conector de Notion falle, y que git guarde el
 historial de cómo cambiaron las reglas.
 
-Última sincronización: 2026-12-09 (Notion editada por última vez el 09/12/2026).
+Última sincronización: 2026-12-14 (Notion editada por última vez el 14/12/2026).
 -->
 
 # Cómo escribimos (copia de Notion)
@@ -186,12 +186,12 @@ nombra el pilar más bajo, porque es por donde conviene empezar.
 | Usamos | No usamos | Por qué |
 |---|---|---|
 | **3 meses** | "13 semanas", "90 días", ni interna ni externamente | La espina interna también está en 12 semanas *(Marcel, 23/09)* |
-| **unas 4 horas por semana** | "3 horas", o separar sesiones de material | Es el total, incluido todo *(Marcel, 23/09)* |
+| **unas 3 horas por semana** | "4 horas", o separar sesiones de material | Es el total, incluido todo *(Marcel, 23/09)*. Bajó de 4 a 3 *(Nicole, 14/12/2026)*: 4 horas le pareció mucho a quien todavía trabaja |
 | **llamada de evaluación** | "sesión de diagnóstico" | Choca con "autodiagnóstico". La llamada es "de cortesía", no "gratuita" ni "gratis" (Marcel, 29/09/2026). Botón: "Agendar evaluación de cortesía". Que el material sea gratis se sigue diciendo así. Su promesa *(Marcel, 14/10)*: "En 45 minutos revisamos tu punto de partida y los puntos ciegos de tu plan, y sales con tu primer paso" |
 | **Cuatro Desgastes** | "Cuatro Jinetes" | Nombre vigente del marco *(Marcel, 23/09)* |
 | **"El objetivo es morir joven… a los 95"** | "…lo más tarde posible" | Versión vigente *(Marcel, 23/09)* |
 | **acción** | "decisión", salvo en la Ficha de Decisiones | Ver "Siempre acción" |
-| **participante del programa piloto** | "ex alumno/a de Jubilar.me" | El público nuevo no conoce esa marca |
+| **participante del programa piloto** | "ex alumno/a de Jubilar.me" | El público nuevo no conoce esa marca. Quien participa en el programa actual es **participante del programa** *(14/12/2026)* |
 | **peak** | **pico** | En Chile es vulgar *(Marcel, 09/09)* |
 | **@extiendetuvitalidad** | @disenatujubilacion | El handle cambió el 05/12/2026 con el nombre nuevo |
 | **acompañar** | "ayudar" | "Ayudar" pone a la persona como necesitada *(del piloto, vigente 23/09)*. Con el Achiever, en la promesa (bio, sitio, CTA, llamada) se dice "diseñar contigo" o "trabajar contigo"; "acompañar" queda para el día a día del programa *(Marcel, 14/10)* |
@@ -229,7 +229,7 @@ La cantidad de sesiones no se publica: se conversa en la llamada.
 ## Estructuras de copy que sí usamos
 
 *(Rescatadas del curso Referente Digital, 23/09/2026.)* Especificidad y
-tiempo ("en 3 meses", "unas 4 horas por semana"); objeción y respuesta; para
+tiempo ("en 3 meses", "unas 3 horas por semana"); objeción y respuesta; para
 quién es y para quién no; dos caminos (prepararse con tiempo o improvisar),
 con el bueno concreto; prueba con nombre, solo con citas verificables;
 derribar una creencia (pregunta real, creencia, contracara con su costo,

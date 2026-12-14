@@ -1,0 +1,82 @@
+/* Landing del Programa de Longevidad Funcional
+   (longevidadfuncional.extiendetuvitalidad.com, 14/12/2026).
+   Usa los componentes de base.css y captura.css; aquí solo va lo propio:
+   pilares, calendario semana a semana, tabla de tiempo y garantía. */
+
+.lf-intro { max-width: 46rem; }
+
+/* ---------- Pilares ---------- */
+.lf-pillars { display: grid; gap: var(--space-3); margin-top: var(--space-4); }
+@media (min-width: 640px) { .lf-pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .lf-pillars { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.lf-pillar h3 { font-size: 1.1rem; margin-bottom: var(--space-2); }
+.lf-pillar p { font-size: 0.92rem; color: var(--dtj-muted); margin: 0 0 var(--space-3); }
+.lf-pillar .lf-goal {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--dtj-green);
+  border-top: 1px solid var(--dtj-border);
+  padding-top: var(--space-2);
+  margin: 0;
+}
+.lf-pillar .lf-goal b { font-family: var(--font-sans); font-style: normal; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dtj-amber); display: block; margin-bottom: 0.2rem; }
+
+/* ---------- Calendario semana a semana ---------- */
+.lf-weeks { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; gap: var(--space-2); }
+@media (min-width: 860px) { .lf-weeks { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-4); } }
+.lf-weeks li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  background: var(--dtj-offwhite);
+  border: 1px solid rgba(14, 58, 47, 0.08);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+}
+.lf-weeks .w {
+  flex-shrink: 0;
+  width: 4.2rem;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--dtj-green);
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+/* En móvil la semana va arriba, para no perder ancho de texto. */
+@media (max-width: 639px) {
+  .lf-weeks li { flex-direction: column; gap: 0.2rem; }
+  .lf-weeks .w { width: auto; font-size: 0.85rem; }
+}
+.lf-weeks .t { display: block; font-weight: 500; color: var(--dtj-green); }
+.lf-weeks .d { display: block; font-size: 0.88rem; color: var(--dtj-muted); }
+.lf-kind {
+  display: inline-block;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 0.15em 0.6em;
+  border-radius: 999px;
+  margin-bottom: 0.25rem;
+}
+.lf-kind.uno { background: var(--dtj-green); color: var(--dtj-cream); }
+.lf-kind.club { background: var(--dtj-cream); color: var(--dtj-green); }
+.lf-kind.ctrl { background: var(--dtj-paper-alt); color: var(--dtj-green); border: 1px solid var(--dtj-border); }
+.lf-weeks li.hito { border-color: var(--dtj-amber); }
+
+/* ---------- Tabla de tiempo ---------- */
+.lf-time { width: 100%; border-collapse: collapse; margin: var(--space-3) 0 var(--space-4); }
+.lf-time td { padding: var(--space-2) 0; border-top: 1px solid var(--dtj-border); vertical-align: top; }
+.lf-time td:last-child { text-align: right; white-space: nowrap; padding-left: var(--space-3); color: var(--dtj-green); font-weight: 500; }
+.lf-time tr:last-child td { font-weight: 600; color: var(--dtj-green); border-top: 2px solid var(--dtj-green); }
+
+/* ---------- Garantía ---------- */
+.lf-guarantee {
+  border: 2px solid var(--dtj-amber);
+  border-radius: var(--radius);
+  background: var(--dtj-offwhite);
+  padding: var(--space-4);
+}
+.lf-guarantee h2 { margin-bottom: var(--space-3); }
+.lf-guarantee .lf-promise { font-family: var(--font-serif); font-size: 1.15rem; line-height: 1.5; color: var(--dtj-green); }
+.lf-guarantee .microcopy-note { font-size: 0.85rem; color: var(--dtj-muted); margin: 0; }

@@ -90,7 +90,7 @@ Lo esencial, para no equivocarse sin abrirla:
   usan solo si son reales, con su dato. Toda pérdida se nombra junto con su
   salida.
 - Datos fijos: **3 meses** (nunca "13 semanas", ni interna ni externamente),
-  **unas 4 horas por semana** en total, **llamada de evaluación**, **Cuatro
+  **unas 3 horas por semana** en total (bajó de 4 el 14/12/2026), **llamada de evaluación**, **Cuatro
   Desgastes**, **acción** para lo que se ejecuta una vez, y quienes dan
   testimonio son **"participante del programa piloto"**.
 - Testimonios: solo citas verificables en Notion. Las citas de Silvia que
